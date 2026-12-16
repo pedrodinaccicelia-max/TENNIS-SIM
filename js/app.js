@@ -1384,9 +1384,10 @@
   function render() {
     const meta = document.getElementById('topMeta');
     document.body.dataset.view = (ui.view === 'game' && state) ? (isTrivia(state) ? 'trivia-game' : 'game') : 'other';
+    document.body.dataset.screen = ui.view === 'home' ? 'home' : 'app';
     document.body.dataset.mode = isTrivia(state) && ['game', 'summary', 'create'].includes(ui.view) ? 'trivia' : 'full';
     stopTriviaClock();
-    document.title = 'Tennis Simulator';
+    document.title = ui.view === 'home' ? 'Tennis Simulator · Simulador de carreira de tênis grátis' : 'Tennis Simulator';
     if (ui.view === 'home') { $app.innerHTML = viewHome(); meta.textContent = account.mode === 'user' ? 'Minhas carreiras' : 'Simulador de carreira'; paintTop(); return; }
     paintTop();
     if (ui.view === 'community') { $app.innerHTML = viewCommunity(); meta.textContent = 'Comunidade'; return; }

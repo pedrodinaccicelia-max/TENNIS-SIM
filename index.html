@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tennis Simulator</title>
-<meta name="description" content="Simulador de carreira de tênis: crie o jogador, tome decisões e dispute Grand Slams, Masters e ATP Finals até a aposentadoria.">
+<title>Tennis Simulator · Simulador de carreira de tênis grátis</title>
+<meta name="description" content="Jogo gratuito de carreira de tênis no navegador: crie seu tenista, dispute Grand Slams, Masters e ATP Finals até a aposentadoria, ou teste seus conhecimentos no modo Trivia com 2.300 perguntas.">
 <meta name="theme-color" content="#0A111E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tennissimulator.com.br/">
@@ -16,10 +16,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Tennis Simulator","url":"https://tennissimulator.com.br/","inLanguage":"pt-BR","description":"Simulador de carreira de tênis gratuito no navegador, com os modos FULL Sim (simulação e decisões) e Trivia (perguntas sobre a história do tênis).","genre":["Esporte","Simulação","Quiz"],"gamePlatform":["Navegador","Computador","Celular"],"applicationCategory":"Game","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"DC Serviços de Tecnologia","email":"contato@tennissimulator.com.br"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Noto+Color+Emoji&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=20261109b">
+<link rel="stylesheet" href="css/styles.css?v=20261216">
 <script async data-ad-frequency-hint="30s" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5296502740665093" crossorigin="anonymous"></script>
 <script>window.adsbygoogle = window.adsbygoogle || []; var adBreak = adConfig = function (o) { adsbygoogle.push(o); }; adConfig({ preloadAdBreaks: 'on', sound: 'off' });</script>
 </head>
@@ -38,17 +39,34 @@
     </div>
   </header>
   <main id="app"></main>
+  <section class="seo-intro" aria-labelledby="introTitle">
+    <h2 id="introTitle">Um simulador de carreira de tênis, do primeiro torneio à aposentadoria</h2>
+    <p>O Tennis Simulator é um jogo gratuito em português, feito para quem acompanha o circuito profissional e já se perguntou como seria construir a própria carreira. Ele roda direto no navegador, no computador ou no celular, sem download e sem cadastro obrigatório: dá para começar como convidado e criar uma conta depois.</p>
+    <div class="seo-grid">
+      <div>
+        <h3>FULL Sim: decisões e simulação</h3>
+        <p>Você cria o tenista, escolhe nacionalidade, mão dominante e backhand, sorteia o overall e a idade de estreia e define o estilo de jogo: All-Court, Saque-Voleio, Agressivo ou Defensivo. A partir daí a temporada segue o calendário real, com os quatro Grand Slams, seis Masters 1000 e o ATP Finals. Cada partida é simulada a partir do overall, da superfície e da fase do torneio. Entre os torneios surgem decisões com chances visíveis, como trocar de técnico, mudar de raquete ou treinar com um ex-número 1, que podem acelerar ou atrapalhar a carreira. Rivais aparecem pelo caminho e as finais contra eles dependem da postura que você escolher.</p>
+      </div>
+      <div>
+        <h3>Trivia: o conhecimento joga por você</h3>
+        <p>No modo Trivia cada rodada de cada torneio é uma pergunta de múltipla escolha sobre a história do tênis: campeões de Grand Slam, números 1 do mundo, recordes, regras e curiosidades do circuito masculino e feminino. São cerca de 2.300 perguntas em quatro níveis de dificuldade. Acertou, avança; errou, está fora. O relógio aperta a cada fase, de 30 segundos na primeira rodada a 10 segundos na final, e de vez em quando aparece uma Pergunta Bônus que vale três vitórias de uma vez. A carreira começa aos 19 anos e vai até os 38.</p>
+      </div>
+    </div>
+    <h3>Ranking, títulos e o resumo da carreira</h3>
+    <p>Cada vitória soma pontos ao ranking, e a posição no fim do ano decide quem disputa o ATP Finals. No fim da carreira, o resumo mostra títulos, Grand Slams, melhor ranking, prêmios em dinheiro, conquistas especiais e uma classificação que vai de Ruim a Lenda. Com uma conta, as carreiras ficam salvas na nuvem e aparecem em qualquer aparelho, e as carreiras encerradas podem ser compartilhadas por link e publicadas na Comunidade, onde todos podem comparar suas trajetórias com as dos outros jogadores.</p>
+    <p><a href="sobre.html">Leia o guia completo de como jogar</a>.</p>
+  </section>
   <footer class="site-foot"><span>Tennis Simulator</span><a href="sobre.html">Como jogar</a><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></footer>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<script src="js/config.js?v=20261109b"></script>
-<script src="js/engine.js?v=20261109b"></script>
-<script src="js/trivia-data.js?v=20261109b"></script>
-<script src="js/trivia-curated.js?v=20261109b"></script>
-<script src="js/trivia.js?v=20261109b"></script>
-<script src="js/cloud.js?v=20261109b"></script>
-<script src="js/ads.js?v=20261109b"></script>
-<script src="js/app.js?v=20261109b"></script>
+<script src="js/config.js?v=20261216"></script>
+<script src="js/engine.js?v=20261216"></script>
+<script src="js/trivia-data.js?v=20261216"></script>
+<script src="js/trivia-curated.js?v=20261216"></script>
+<script src="js/trivia.js?v=20261216"></script>
+<script src="js/cloud.js?v=20261216"></script>
+<script src="js/ads.js?v=20261216"></script>
+<script src="js/app.js?v=20261216"></script>
 </body>
 </html>

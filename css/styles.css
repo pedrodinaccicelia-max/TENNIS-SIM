@@ -670,3 +670,13 @@ body[data-view="game"] .ad-top, body[data-view="trivia-game"] .ad-top { margin: 
 .ad-pop-card { width: min(380px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: grid; gap: 14px; justify-items: center; }
 .ad-pop-head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .ad-pop ins.adsbygoogle { display: inline-block; width: 300px; height: 250px; }
+
+/* ---------- Texto de apresentação (tela inicial) ---------- */
+.seo-intro { display: none; margin: 40px 0 8px; padding-top: 28px; border-top: 1px solid var(--line); color: var(--muted); max-width: 920px; }
+body[data-screen="home"] .seo-intro { display: block; }
+.seo-intro h2 { font: 800 clamp(22px, 3vw, 30px)/1.1 var(--f-display, inherit); text-transform: uppercase; color: var(--fg); margin: 0 0 12px; }
+.seo-intro h3 { font: 700 19px/1.2 var(--f-data); text-transform: uppercase; color: var(--fg); margin: 20px 0 8px; }
+.seo-intro p { line-height: 1.6; margin: 0 0 10px; }
+.seo-intro a { color: inherit; }
+.seo-grid { display: grid; gap: 8px 32px; }
+@media (min-width: 860px) { .seo-grid { grid-template-columns: 1fr 1fr; } }
